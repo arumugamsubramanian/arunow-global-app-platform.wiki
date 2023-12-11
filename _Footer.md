@@ -1,0 +1,1 @@
+All rights reserved. Year 2024
